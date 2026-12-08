@@ -1,0 +1,11 @@
+{
+  "name": "blue-pulse-bip6",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zepp OS watchface for Amazfit Bip 6",
+  "scripts": {
+    "assets": "python tools/gen_assets.py",
+    "build": "zeus build",
+    "preview": "zeus preview"
+  }
+}
